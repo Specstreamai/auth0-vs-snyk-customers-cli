@@ -1,0 +1,51 @@
+company_name,domain,adoption_status,domain_authority,country,hiring_status,source_url
+Docker,docker.com,Uses Auth0 only,69,United States,Not hiring,https://www.docker.com/trust/privacy/sub-processors/
+Branch,branch.io,Uses Auth0 only,64,United States,Not hiring,https://trust.branch.io/subprocessors
+Proofpoint,proofpoint.com,Uses Auth0 only,64,United States,Not hiring,https://www.proofpoint.com/jp/legal/trust/subprocessors
+Check Point Software,checkpoint.com,Uses Auth0 only,63,United States,Not hiring,https://www.checkpoint.com/sub-processors-list/
+Meltwater,meltwater.com,Uses Auth0 only,62,Germany,Not hiring,https://www.meltwater.com/en/privacy/subprocessors
+Beamery,beamery.com,Uses Auth0 only,59,Global,Not hiring,https://trust.beamery.com/subprocessors
+Help Scout,helpscout.com,Uses Auth0 only,58,United States,Not hiring,https://www.helpscout.com/company/legal/sub-processors/
+Ecosia,ecosia.org,Uses Auth0 only,57,Global,Not hiring,https://trust.ecosia.org/subprocessors
+chainalysis.com,chainalysis.com,Uses Auth0 only,56,Global,Not hiring,https://trust.chainalysis.com/subprocessors
+Chartbeat,chartbeat.com,Uses Auth0 only,56,Global,Not hiring,https://lp.chartbeat.com/subProcessors
+The Predictive Index,predictiveindex.com,Uses Auth0 only,56,United States,Not hiring,https://www.predictiveindex.com/privacy/subprocessors/
+Jamf,jamf.com,Uses Auth0 only,55,United States,Not hiring,https://www.jamf.com/trust-center/legal/jamf-sub-processors/
+Jobber,getjobber.com,Uses Auth0 only,55,United States,Not hiring,https://www.getjobber.com/subprocessors/
+pantheon.io,pantheon.io,Uses Auth0 only,55,United States,Not hiring,https://trust.pantheon.io/subprocessors
+Cypress,cypress.io,Uses Auth0 only,54,United States,Not hiring,https://www-production.cypress.io/subprocessors
+Getambassador,getambassador.com,Uses Auth0 only,54,United States,Not hiring,https://trust.getambassador.com/subprocessors
+Aqua,aquasec.com,Uses Auth0 only,53,Israel,Hiring (18 open roles),https://www.aquasec.com/trust/sub-processors/
+Temporal,temporal.io,Uses Auth0 only,53,United States,Not hiring,https://trust.temporal.io/subprocessors
+Blackboard,blackboard.com,Uses Auth0 only,52,United States,Not hiring,https://www.blackboard.com/trust-center/sub-processors
+InfluxData,influxdata.com,Uses Auth0 only,51,United States,Not hiring,https://www.influxdata.com/legal/influxdata-subprocessors/
+TiDB,pingcap.com,Uses Auth0 only,50,United States,Not hiring,https://www.pingcap.com/legal/sub-processors-and-affiliates-for-tidb-cloud-services/
+BetterCloud,bettercloud.com,Uses Auth0 only,49,Global,Hiring (1 open roles),https://www.bettercloud.com/subprocessors/
+Integrate,integrate.com,Uses Auth0 only,49,United States,Not hiring,https://www.integrate.com/subprocessors/
+Serverless,serverless.com,Uses Snyk only,49,United States,Not hiring,https://trust.serverless.com/subprocessors
+Symphony,symphony.com,Uses Auth0 only,49,Global,Not hiring,https://symphony.com/legal/sub-processors/
+Aerospike,aerospike.com,Uses Auth0 only,48,United States,Not hiring,https://trust.aerospike.com/subprocessors
+Datacolor,datacolor.com,Uses Auth0 only,47,United States,Not hiring,https://www.datacolor.com/legal/sub-processors/
+Gainsight Software,gainsight.com,Uses Auth0 only,46,India,Hiring (6 open roles),https://www.gainsight.com/policy/sub-processors/
+Multiverse,multiverse.io,Uses Auth0 only,46,United States,Not hiring,https://trust.multiverse.io/subprocessors
+Checkr,checkr.com,Uses Auth0 only,45,United States,Not hiring,https://checkr.com/legal/sub-processor-list
+Shelf.io,shelf.io,Uses Auth0 only,44,Global,Not hiring,https://trust.shelf.io/subprocessors
+Vendr,vendr.com,Uses Auth0 only,43,United States,Not hiring,https://www.vendr.com/legal/data-subprocessors
+DoiT,doit.com,Uses Auth0 only,42,Global,Not hiring,https://help.doit.com/docs/vendor-information/subprocessors
+Strise,strise.ai,Uses Auth0 only,42,Norway,Not hiring,https://trust.strise.ai/subprocessors
+Ketch,ketch.com,Uses Auth0 only,41,United States,Not hiring,https://trust.ketch.com/subprocessors
+Unito,unito.io,Uses Auth0 only,41,United States,Not hiring,https://unito.io/sub-processors/
+Evervault,evervault.com,Uses Auth0 only,40,Ireland,Not hiring,https://trust.evervault.com/subprocessors
+Finsweet,finsweet.com,Uses Auth0 only,40,United States,Not hiring,https://trust.finsweet.com/subprocessors
+Tackle Sub processors,tackle.io,Uses Auth0 only,40,United States,Not hiring,https://go.tackle.io/tackle-subprocessors
+Agriwebb,agriwebb.com,Uses Auth0 only,39,Global,Not hiring,https://www.agriwebb.com/sub-processor-list
+Contextual AI,contextual.ai,Uses Auth0 only,39,United States,Not hiring,https://trust.contextual.ai/subprocessors
+CustomFit.ai,customfit.ai,Uses Auth0 only,39,Global,Not hiring,https://www.customfit.ai/sub-processors
+Hanzo,hanzo.co,Uses Auth0 only,39,Colombia,Not hiring,https://hanzo.co/subprocessors/
+Heliumdev,heliumdev.com,Uses Auth0 only,39,Global,Not hiring,https://heliumdev.com/subprocessors
+Imitate Email,imitate.email,Uses Auth0 only,39,Global,Not hiring,https://imitate.email/subprocessors
+Didomi,didomi.io,Uses Auth0 only,38,Global,Not hiring,https://trust.didomi.io/subprocessors
+Getaleph,getaleph.com,Uses Auth0 only,38,Global,Not hiring,https://www.getaleph.com/subprocessors
+Getfastr,getfastr.com,Uses Auth0 only,38,United States,Not hiring,https://getfastr.com/subprocessors
+Metaplane,metaplane.dev,Uses Auth0 only,38,United States,Not hiring,https://www.metaplane.dev/legal/subprocessors
+Nested Knowledge,nested-knowledge.com,Uses Auth0 only,38,Global,Not hiring,https://about.nested-knowledge.com/docs/third-party-services-and-subprocessors-policy/
